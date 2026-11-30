@@ -1,0 +1,126 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&family=Black+Ops+One&display=swap');
+
+body {
+    font-family: "Jersey 10", sans-serif;
+    text-align: center;
+    padding: 30px;
+    color: #49352b;
+    background: url("imagenes/fondo.jpeg") center/cover fixed;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255,248,230,.94);
+    border-radius: 20px;
+}
+
+header { padding: 30px 10px; }
+
+h1, h2, h3, h4 {
+    font-family: "Black Ops One", sans-serif;
+    color: #68452f;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 1.8rem; margin-bottom: 25px; }
+h3 { font-size: 1.3rem; color: #8b6248; margin: 30px 0 15px; }
+h4 { font-size: 1rem; }
+
+.subtitulo { font-size: 1.5rem; color: #8b6248; }
+
+nav, footer {
+    background: #a0d4d6;
+    border-radius: 12px;
+}
+
+nav { margin-bottom: 30px; }
+nav ul { list-style: none; padding: 0; margin: 0; }
+nav li { margin: 5px; }
+
+nav a, .boton-juego, .volver-arriba {
+    display: inline-block;
+    color: #49352b;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+nav a { font-size: 1.4rem; padding: 10px 20px; }
+nav a:hover, .boton-juego:hover {
+    background: #6daeb1;
+    color: white;
+}
+
+.seccion {
+    padding: 35px 15px;
+    margin-bottom: 30px;
+    border-bottom: 2px dashed #c8a98a;
+}
+
+p { font-size: 1.3rem; line-height: 1.5; margin: 20px 0; }
+
+.adaptable {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.adaptable:hover { transform: scale(1.02); }
+
+.tarjeta-integrante, .juego {
+    padding: 20px;
+    margin: 10px;
+    border-radius: 15px;
+    background: #f0dfc5;
+}
+
+.juego {
+    padding: 25px;
+    margin: 30px 0;
+    background: #f5e8d3;
+    border-radius: 20px;
+}
+
+.boton-juego {
+    background: #a0d4d6;
+    font-size: 1.5rem;
+    padding: 12px 25px;
+    margin: 15px;
+    border-radius: 12px;
+}
+
+.boton-juego:hover { transform: scale(1.05); }
+
+.volver-arriba {
+    background: #d8b995;
+    padding: 10px 20px;
+    font-size: 1.3rem;
+    margin: 20px;
+}
+
+.volver-arriba:hover { background: #b9916b; color: white; }
+
+footer { padding: 20px; margin-top: 30px; }
+footer p { font-size: 1.1rem; margin: 5px; }
+
+@media (max-width: 600px) {
+    body { padding: 10px; background-attachment: scroll; }
+    main { width: 100%; padding: 15px; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.1rem; }
+    nav ul { display: flex; flex-direction: column; }
+    nav a { display: block; }
+    p { font-size: 1.1rem; }
+    .seccion { padding: 25px 5px; }
+    .juego { padding: 15px; }
+    .boton-juego { font-size: 1.2rem; }
+}
+
