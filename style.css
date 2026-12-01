@@ -1,4 +1,5 @@
 
+
 @import url('https://fonts.googleapis.com/css2?family=Jersey+10&family=Black+Ops+One&display=swap');
 
 body {
@@ -6,7 +7,7 @@ body {
     text-align: center;
     padding: 30px;
     color: #49352b;
-    background: url("imagenes/fondo.jpeg") center/cover fixed;
+    background: url("Imagenes/fondo.jpeg") center/cover fixed;
 }
 
 main {
@@ -123,4 +124,6 @@ footer p { font-size: 1.1rem; margin: 5px; }
     .juego { padding: 15px; }
     .boton-juego { font-size: 1.2rem; }
 }
+
+
 
